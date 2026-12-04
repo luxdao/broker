@@ -6,7 +6,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/types"
 )
 
 // Feed aggregates real-time market data across all providers.

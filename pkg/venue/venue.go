@@ -7,7 +7,7 @@ package venue
 import (
 	"context"
 
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/types"
 )
 
 // Venue is the trading-venue interface consumed by the smart order router,

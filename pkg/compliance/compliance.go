@@ -3,13 +3,13 @@
 // broker-dealer compliance workflows.
 //
 // All domain types and the store interface are re-exported from
-// github.com/luxfi/compliance. This package adds only HTTP handlers
+// lux.network/compliance. This package adds only HTTP handlers
 // and broker-specific wiring.
 package compliance
 
 import (
-	"github.com/luxfi/compliance/pkg/store"
-	"github.com/luxfi/compliance/pkg/types"
+	"lux.network/compliance/pkg/store"
+	"lux.network/compliance/pkg/types"
 )
 
 // --- Type aliases: re-export all types from the compliance library ---

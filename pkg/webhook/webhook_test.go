@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/broker/pkg/taskqueue"
+	"lux.network/broker/pkg/taskqueue"
 )
 
 func TestDeliver_Success(t *testing.T) {

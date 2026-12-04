@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/broker/pkg/marketdata"
+	"lux.network/broker/pkg/marketdata"
 )
 
 // Server provides WebSocket market data streaming to clients.

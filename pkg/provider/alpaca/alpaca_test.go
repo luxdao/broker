@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/types"
 )
 
 // testServer creates a mock Alpaca API server with route handlers.

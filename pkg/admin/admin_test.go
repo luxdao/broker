@@ -14,7 +14,7 @@ import (
 
 	"golang.org/x/crypto/bcrypt"
 
-	"github.com/luxfi/broker/pkg/token"
+	"lux.network/broker/pkg/token"
 )
 
 const testSecret = "test-jwt-secret-32bytes-minimum!"

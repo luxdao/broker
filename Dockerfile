@@ -13,7 +13,7 @@ RUN apk add --no-cache git ca-certificates
 #   SECURITY ERROR
 #
 # go.sum is CORRECT and must not be "fixed" to the proxy value; verified by
-# measuring both ways. luxfi/* is deliberately absent here -- it is public, and
+# measuring both ways. lux.network/* is deliberately absent here -- it is public, and
 # resolving it through the proxy is what pins it to bytes the sumdb signed.
 ENV GOPRIVATE=github.com/hanzoai/*
 

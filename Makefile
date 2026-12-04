@@ -23,11 +23,11 @@ proto:
 		proto/broker.proto
 
 docker:
-	docker build --platform linux/amd64 -t ghcr.io/luxfi/broker:$(VERSION) -t ghcr.io/luxfi/broker:latest .
+	docker build --platform linux/amd64 -t oci.hanzo.ai/luxdao/broker:$(VERSION) -t oci.hanzo.ai/luxdao/broker:latest .
 
 docker-push:
-	docker push ghcr.io/luxfi/broker:$(VERSION)
-	docker push ghcr.io/luxfi/broker:latest
+	docker push oci.hanzo.ai/luxdao/broker:$(VERSION)
+	docker push oci.hanzo.ai/luxdao/broker:latest
 
 tag:
 	@echo "Current version: $(VERSION)"

@@ -10,9 +10,9 @@ import (
 	"time"
 
 	"github.com/go-chi/chi/v5"
-	"github.com/luxfi/broker/pkg/auth"
-	"github.com/luxfi/broker/pkg/provider"
-	"github.com/luxfi/broker/pkg/webhook"
+	"lux.network/broker/pkg/auth"
+	"lux.network/broker/pkg/provider"
+	"lux.network/broker/pkg/webhook"
 )
 
 // RouterOption configures optional dependencies for the compliance router.

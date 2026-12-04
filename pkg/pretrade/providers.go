@@ -4,7 +4,7 @@ import "context"
 
 // CapTableProvider returns accreditation, suitability, and offering-level
 // restriction state for an investor / offering pair. Backed in production
-// by github.com/luxfi/captable. Defined here so the gate can be
+// by lux.network/captable. Defined here so the gate can be
 // constructed with mocks in tests and so the consumed surface is
 // minimal and stable.
 type CapTableProvider interface {
@@ -20,7 +20,7 @@ type CapTableProvider interface {
 }
 
 // TransferProvider exposes the canonical transfer-restriction Check for
-// the cap-table-of-record. Backed in production by github.com/luxfi/
+// the cap-table-of-record. Backed in production by lux.network/
 // transfer/pkg/restrictions. The gate uses this as a cross-check against
 // the offering-level RestrictionStatus: any disagreement is a hard deny.
 type TransferProvider interface {
@@ -44,7 +44,7 @@ type KYCProvider interface {
 }
 
 // ChainComplianceProvider delegates the on-chain ERC-3643 modular
-// compliance check. Backed in production by github.com/luxfi/securities/
+// compliance check. Backed in production by lux.network/securities/
 // erc3643/compliance.go. The provider is queried only when the order
 // carries a non-empty TokenAddress.
 type ChainComplianceProvider interface {

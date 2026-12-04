@@ -20,7 +20,7 @@ import (
 )
 
 // UpdateWebhookAuthKey rotates the TransactAPI HMAC verification key
-// on the NCPS side. The new key must already be persisted in luxfi/kms
+// on the NCPS side. The new key must already be persisted in lux.network/kms
 // under `shared/northcapital/<env>/webhookAuthKey` (next version) so
 // inbound webhooks signed with the new key can be verified immediately
 // on issuance. The adapter retains the prior key for the documented

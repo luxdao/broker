@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/broker/pkg/provider"
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/provider"
+	"lux.network/broker/pkg/types"
 )
 
 // mockProvider implements provider.Provider for testing frontend handlers.

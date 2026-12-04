@@ -11,9 +11,9 @@ import (
 
 	"github.com/go-chi/chi/v5"
 
-	"github.com/luxfi/broker/pkg/audit"
-	"github.com/luxfi/broker/pkg/provider"
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/audit"
+	"lux.network/broker/pkg/provider"
+	"lux.network/broker/pkg/types"
 )
 
 // --- Input validation ---

@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/go-chi/chi/v5"
-	"github.com/luxfi/broker/pkg/webhook"
+	"lux.network/broker/pkg/webhook"
 	"github.com/rs/zerolog/log"
 )
 

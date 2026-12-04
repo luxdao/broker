@@ -1,7 +1,7 @@
 package alpaca
 
 import (
-	"github.com/luxfi/broker/pkg/provider"
+	"lux.network/broker/pkg/provider"
 )
 
 // Compile-time assertions that *Provider implements all optional interfaces.

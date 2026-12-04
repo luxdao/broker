@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/luxfi/broker/pkg/provider"
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/provider"
+	"lux.network/broker/pkg/types"
 )
 
 const (

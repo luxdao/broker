@@ -14,17 +14,17 @@ import (
 	chimw "github.com/go-chi/chi/v5/middleware"
 	"github.com/go-chi/cors"
 
-	"github.com/luxfi/broker/pkg/accounts"
-	"github.com/luxfi/broker/pkg/audit"
-	"github.com/luxfi/broker/pkg/auth"
-	"github.com/luxfi/broker/pkg/funding"
-	"github.com/luxfi/broker/pkg/marketdata"
-	"github.com/luxfi/broker/pkg/provider"
-	"github.com/luxfi/broker/pkg/risk"
-	"github.com/luxfi/broker/pkg/router"
-	"github.com/luxfi/broker/pkg/types"
-	"github.com/luxfi/broker/pkg/webhook"
-	"github.com/luxfi/broker/pkg/ws"
+	"lux.network/broker/pkg/accounts"
+	"lux.network/broker/pkg/audit"
+	"lux.network/broker/pkg/auth"
+	"lux.network/broker/pkg/funding"
+	"lux.network/broker/pkg/marketdata"
+	"lux.network/broker/pkg/provider"
+	"lux.network/broker/pkg/risk"
+	"lux.network/broker/pkg/router"
+	"lux.network/broker/pkg/types"
+	"lux.network/broker/pkg/webhook"
+	"lux.network/broker/pkg/ws"
 )
 
 type Server struct {

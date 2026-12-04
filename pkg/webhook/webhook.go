@@ -19,7 +19,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/luxfi/broker/pkg/taskqueue"
+	"lux.network/broker/pkg/taskqueue"
 	"github.com/rs/zerolog/log"
 )
 

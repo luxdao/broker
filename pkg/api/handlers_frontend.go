@@ -8,7 +8,7 @@ import (
 
 	"github.com/go-chi/chi/v5"
 
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/types"
 )
 
 // Frontend-to-provider asset class mapping.

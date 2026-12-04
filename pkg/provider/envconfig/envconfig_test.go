@@ -4,7 +4,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/luxfi/broker/pkg/provider"
+	"lux.network/broker/pkg/provider"
 )
 
 func TestRegisterFromEnv_NoVars(t *testing.T) {

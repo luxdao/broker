@@ -11,10 +11,10 @@ import (
 	"time"
 
 	"github.com/go-chi/chi/v5"
-	"github.com/luxfi/broker/pkg/provider"
-	"github.com/luxfi/broker/pkg/types"
-	"github.com/luxfi/broker/pkg/webhook"
-	"github.com/luxfi/compliance/pkg/onboarding"
+	"lux.network/broker/pkg/provider"
+	"lux.network/broker/pkg/types"
+	"lux.network/broker/pkg/webhook"
+	"lux.network/compliance/pkg/onboarding"
 	"github.com/rs/zerolog/log"
 )
 

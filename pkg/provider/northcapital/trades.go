@@ -11,7 +11,7 @@
 //
 // A Trade settled means the corresponding ERC-3643 SecurityToken
 // movement settled on Lux Network (mint for primary, transfer for
-// secondary). Parity is enforced by luxfi/transfer; divergence
+// secondary). Parity is enforced by lux.network/transfer; divergence
 // triggers an amld alert and freezes new transfers (brief §5).
 //
 // Source-of-design: Public-Spec

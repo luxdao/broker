@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/types"
 )
 
 // GetPortfolio returns account + positions for a sub-account.

@@ -6,9 +6,9 @@
 //   POST /tapiv3/index.php/v1/getAllOfferings  — directory listing, paginated
 //
 // Each Offering binds 1:1 to an ERC-3643 / T-REX SecurityToken on
-// the Lux Network primary EVM (luxfi/captable). Token metadata is
+// the Lux Network primary EVM (lux.network/captable). Token metadata is
 // anchored at issuance; reconciliation between TransactAPI Offering
-// state and on-chain token state runs continuously (luxfi/transfer).
+// state and on-chain token state runs continuously (lux.network/transfer).
 //
 // Source-of-design: Public-Spec
 // Source-ref: https://transactapi.readme.io/reference

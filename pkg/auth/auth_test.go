@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/broker/pkg/token"
+	"lux.network/broker/pkg/token"
 )
 
 func okHandler(w http.ResponseWriter, r *http.Request) {

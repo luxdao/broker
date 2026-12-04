@@ -6,7 +6,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/broker/pkg/provider"
+	"lux.network/broker/pkg/provider"
 )
 
 // AccountMapping links a user ID (from IAM) to a provider account ID.

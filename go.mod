@@ -1,4 +1,4 @@
-module github.com/luxfi/broker
+module lux.network/broker
 
 go 1.26.4
 
@@ -7,8 +7,8 @@ require (
 	github.com/go-chi/cors v1.2.2
 	github.com/hanzoai/commerce v1.36.5
 	github.com/jackc/pgx/v5 v5.9.1
-	github.com/luxfi/compliance v0.2.2
-	github.com/luxfi/zap v0.2.0
+	lux.network/compliance v0.5.2
+	lux.network/zap v1.2.12
 	github.com/rs/zerolog v1.35.0
 	golang.org/x/crypto v0.49.0
 )
@@ -19,7 +19,7 @@ require (
 	github.com/jackc/pgpassfile v1.0.0 // indirect
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect
 	github.com/jackc/puddle/v2 v2.2.2 // indirect
-	github.com/luxfi/mdns v0.1.0 // indirect
+	lux.network/mdns v0.2.2 // indirect
 	github.com/mattn/go-colorable v0.1.14 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
 	github.com/miekg/dns v1.1.62 // indirect

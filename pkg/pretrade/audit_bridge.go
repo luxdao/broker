@@ -3,7 +3,7 @@ package pretrade
 import (
 	"encoding/json"
 
-	"github.com/luxfi/broker/pkg/audit"
+	"lux.network/broker/pkg/audit"
 )
 
 // AuditLogSink adapts a *audit.Log into the local AuditSink. Use this

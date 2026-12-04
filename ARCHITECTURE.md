@@ -220,7 +220,7 @@ type Provider interface {
 
 ### Compliance (`pkg/compliance/`)
 
-KYC/KYB onboarding, fund management, eSign, RBAC, reporting. Mounted at `/compliance`. PostgreSQL or in-memory store. AML/fraud screening runs against the OFAC SDN list and the ScamSniffer scam-address database, with the native `github.com/luxfi/aml` engine (`amld`) as the deeper risk-scoring backend, plus a webhook dispatcher (`compliance/webhooks/`).
+KYC/KYB onboarding, fund management, eSign, RBAC, reporting. Mounted at `/compliance`. PostgreSQL or in-memory store. AML/fraud screening runs against the OFAC SDN list and the ScamSniffer scam-address database, with the native `lux.network/aml` engine (`amld`) as the deeper risk-scoring backend, plus a webhook dispatcher (`compliance/webhooks/`).
 
 ### Audit (`pkg/audit/`)
 
@@ -361,7 +361,7 @@ brokerd
 ```yaml
 Namespace: broker
 Deployment: broker (1 replica, scales horizontally)
-  Image: ghcr.io/luxfi/broker:{tag}
+  Image: oci.hanzo.ai/luxdao/broker:{tag}
   Port: 8090
   Resources: 100m-500m CPU, 64Mi-256Mi RAM
   Probes: /healthz (readiness 5s, liveness 30s)
@@ -389,7 +389,7 @@ Broker runs natively (`make run`) against the local Postgres and configured prov
 
 ### CI/CD
 
-Image built by PaaS (platform.hanzo.ai) via Tekton pipeline. Cloud Build config exists for GCP fallback (`cloudbuild.yaml`). Images pushed to `ghcr.io/luxfi/broker:{tag}`.
+Image built by PaaS (platform.hanzo.ai) via Tekton pipeline. Cloud Build config exists for GCP fallback (`cloudbuild.yaml`). Images pushed to `oci.hanzo.ai/luxdao/broker:{tag}`.
 
 ## Technology Choices
 
@@ -418,8 +418,8 @@ The single-binary architecture means "scaling" is primarily about running more r
 
 | System | Relationship |
 |--------|-------------|
-| `luxfi/compliance` | Extracted compliance module (KYC/AML) |
-| `luxfi/bank` | Customer-facing apps consuming broker API |
+| `lux.network/compliance` | Extracted compliance module (KYC/AML) |
+| `lux.network/bank` | Customer-facing apps consuming broker API |
 | `hanzoai/commerce` | Payment processors (Plaid, Braintree, Stripe) used by funding service |
 | `hanzoai/iam` | Identity provider. Broker validates OIDC tokens, scopes to org. |
 | `kms.hanzo.ai` | All provider credentials. KMSSecret CRDs sync to K8s. |

@@ -24,7 +24,7 @@
 package lx
 
 import (
-	"github.com/luxfi/zap"
+	"lux.network/zap"
 )
 
 // Opcodes — must match the dex-server ZAP handler table.

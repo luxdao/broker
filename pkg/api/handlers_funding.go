@@ -7,7 +7,7 @@ import (
 
 	"github.com/go-chi/chi/v5"
 
-	"github.com/luxfi/broker/pkg/funding"
+	"lux.network/broker/pkg/funding"
 )
 
 // handleDeposit processes a deposit into a trading account via a payment processor.

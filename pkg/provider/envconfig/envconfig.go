@@ -6,34 +6,34 @@ import (
 	"log/slog"
 	"os"
 
-	"github.com/luxfi/broker/pkg/provider"
-	"github.com/luxfi/broker/pkg/provider/alpaca"
-	"github.com/luxfi/broker/pkg/provider/alpaca_omnisub"
-	"github.com/luxfi/broker/pkg/provider/apex"
-	"github.com/luxfi/broker/pkg/provider/binance"
-	"github.com/luxfi/broker/pkg/provider/bitgo"
-	"github.com/luxfi/broker/pkg/provider/circle"
-	"github.com/luxfi/broker/pkg/provider/coinbase"
-	"github.com/luxfi/broker/pkg/provider/currencycloud"
-	"github.com/luxfi/broker/pkg/provider/falcon"
-	"github.com/luxfi/broker/pkg/provider/finix"
-	"github.com/luxfi/broker/pkg/provider/fireblocks"
-	"github.com/luxfi/broker/pkg/provider/gemini"
-	"github.com/luxfi/broker/pkg/provider/ibkr"
-	"github.com/luxfi/broker/pkg/provider/kraken"
-	"github.com/luxfi/broker/pkg/provider/lmax"
-	"github.com/luxfi/broker/pkg/provider/lx"
-	"github.com/luxfi/broker/pkg/provider/polygon"
-	"github.com/luxfi/broker/pkg/provider/sfox"
-	"github.com/luxfi/broker/pkg/provider/tradier"
+	"lux.network/broker/pkg/provider"
+	"lux.network/broker/pkg/provider/alpaca"
+	"lux.network/broker/pkg/provider/alpaca_omnisub"
+	"lux.network/broker/pkg/provider/apex"
+	"lux.network/broker/pkg/provider/binance"
+	"lux.network/broker/pkg/provider/bitgo"
+	"lux.network/broker/pkg/provider/circle"
+	"lux.network/broker/pkg/provider/coinbase"
+	"lux.network/broker/pkg/provider/currencycloud"
+	"lux.network/broker/pkg/provider/falcon"
+	"lux.network/broker/pkg/provider/finix"
+	"lux.network/broker/pkg/provider/fireblocks"
+	"lux.network/broker/pkg/provider/gemini"
+	"lux.network/broker/pkg/provider/ibkr"
+	"lux.network/broker/pkg/provider/kraken"
+	"lux.network/broker/pkg/provider/lmax"
+	"lux.network/broker/pkg/provider/lx"
+	"lux.network/broker/pkg/provider/polygon"
+	"lux.network/broker/pkg/provider/sfox"
+	"lux.network/broker/pkg/provider/tradier"
 
 	// International adapters
-	"github.com/luxfi/broker/pkg/provider/btgpactual"
-	"github.com/luxfi/broker/pkg/provider/ig"
-	"github.com/luxfi/broker/pkg/provider/questrade"
-	"github.com/luxfi/broker/pkg/provider/saxo"
-	"github.com/luxfi/broker/pkg/provider/stake"
-	"github.com/luxfi/broker/pkg/provider/zerodha"
+	"lux.network/broker/pkg/provider/btgpactual"
+	"lux.network/broker/pkg/provider/ig"
+	"lux.network/broker/pkg/provider/questrade"
+	"lux.network/broker/pkg/provider/saxo"
+	"lux.network/broker/pkg/provider/stake"
+	"lux.network/broker/pkg/provider/zerodha"
 )
 
 // RegisterFromEnv reads provider environment variables and registers
@@ -43,7 +43,7 @@ import (
 func RegisterFromEnv(registry *provider.Registry) int {
 	n := 0
 
-	// Lux DEX (luxfi/dex precompile, ZAP transport) — first-class venue
+	// Lux DEX (lux.network/dex precompile, ZAP transport) — first-class venue
 	// for any chain shipping the DEX precompile (Lux mainnet, Lux chain-VMs,
 	// or any downstream tenant L1). Auto-registers when LUX_DEX_ADDR is set or
 	// ENVIRONMENT=local.

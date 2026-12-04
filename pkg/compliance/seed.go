@@ -3,7 +3,7 @@ package compliance
 import (
 	"time"
 
-	"github.com/luxfi/compliance/pkg/rbac"
+	"lux.network/compliance/pkg/rbac"
 )
 
 // SeedStore populates the store with demo data for development.

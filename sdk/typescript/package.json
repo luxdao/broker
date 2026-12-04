@@ -1,5 +1,5 @@
 {
-  "name": "@luxfi/broker",
+  "name": "@luxdao/broker",
   "version": "0.1.0",
   "description": "Lux Broker API client — unified access to Alpaca, IBKR, BitGo, FalconX, Finix",
   "type": "module",

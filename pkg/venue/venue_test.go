@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/types"
 )
 
 type stubProvider struct {

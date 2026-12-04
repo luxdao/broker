@@ -3,7 +3,7 @@ package provider
 import (
 	"context"
 
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/types"
 )
 
 // FuturesProvider is an optional interface for providers that support futures trading.

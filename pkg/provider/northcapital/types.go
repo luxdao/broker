@@ -16,7 +16,7 @@ package northcapital
 import (
 	"time"
 
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/types"
 )
 
 // --- Aliases to existing broker/pkg/types so the rest of the stack

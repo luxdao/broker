@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/broker/pkg/provider"
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/provider"
+	"lux.network/broker/pkg/types"
 )
 
 // mockProviderForResolver implements provider.Provider for testing AutoDiscover.

@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/broker/pkg/provider"
+	"lux.network/broker/pkg/provider"
 )
 
 const testUserID = "test-user-001"

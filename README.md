@@ -2,7 +2,7 @@
 
 # Broker
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/broker&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/broker&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/broker&ref=main&action=deploy)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/broker&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/broker&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/broker&ref=main&action=deploy)
 
 Multi-venue trading router with smart order routing, pre-trade risk, instant settlement, and real-time market data aggregation across 16 institutional providers.
 
@@ -300,11 +300,11 @@ make docker-push    # Push to ghcr.io
 ## Docker
 
 ```bash
-docker build --platform linux/amd64 -t ghcr.io/luxfi/broker:latest .
-docker run -p 8090:8090 -e ALPACA_API_KEY=... -e ALPACA_API_SECRET=... ghcr.io/luxfi/broker:latest
+docker build --platform linux/amd64 -t oci.hanzo.ai/luxdao/broker:latest .
+docker run -p 8090:8090 -e ALPACA_API_KEY=... -e ALPACA_API_SECRET=... oci.hanzo.ai/luxdao/broker:latest
 ```
 
-Image: `ghcr.io/luxfi/broker` — 7.5 MB, alpine-based, healthcheck on `/healthz`.
+Image: `oci.hanzo.ai/luxdao/broker` — 7.5 MB, alpine-based, healthcheck on `/healthz`.
 
 ## Project Structure
 
@@ -349,8 +349,8 @@ broker/
 
 | Module | Purpose |
 |--------|---------|
-| [luxfi/compliance](https://github.com/luxfi/compliance) | KYC/AML, identity verification, regulatory frameworks |
-| [luxfi/bank](https://github.com/luxfi/bank) | Customer apps, payments, admin dashboard |
+| [lux.network/compliance](https://github.com/luxdao/compliance) | KYC/AML, identity verification, regulatory frameworks |
+| [lux.network/bank](https://github.com/luxdao/bank) | Customer apps, payments, admin dashboard |
 | [hanzoai/commerce](https://github.com/hanzoai/commerce) | Payment processors (Plaid, Braintree, Stripe) |
 | [hanzoai/iam](https://github.com/hanzoai/iam) | Identity and access management (OAuth2/OIDC) |
 

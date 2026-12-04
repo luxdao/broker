@@ -1,6 +1,6 @@
 # Broker — Go multi-provider broker + compliance API
 # Deploy: kubectl apply -f k8s/deployment.yaml
-# Image built by CI: ghcr.io/luxfi/broker:{ENV}
+# Image built by CI: oci.hanzo.ai/luxdao/broker:{ENV}
 # Ingress: broker.{ENV}.example.com (defined in universe/k8s/{ENV}/ingress.yaml)
 ---
 apiVersion: apps/v1
@@ -25,7 +25,7 @@ spec:
       terminationGracePeriodSeconds: 30
       containers:
         - name: broker
-          image: ghcr.io/luxfi/broker:{ENV}
+          image: oci.hanzo.ai/luxdao/broker:{ENV}
           ports:
             - containerPort: 8090
               name: http

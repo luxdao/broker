@@ -1,9 +1,9 @@
 // Package lx is the broker provider for the on-chain Lux DEX
-// (luxfi/dex precompile + native ZAP transport). Works against any chain
+// (lux.network/dex precompile + native ZAP transport). Works against any chain
 // that ships the DEX precompile -- Lux mainnet, Lux chain-VMs, or any
 // downstream tenant L1.
 //
-// Transport is luxfi/zap: zero-copy binary RPC over TCP with opcode
+// Transport is lux.network/zap: zero-copy binary RPC over TCP with opcode
 // dispatch via message flags. No JSON, no gRPC, no HTTP. Every request
 // and response has a fixed schema defined in schema.go.
 //
@@ -24,9 +24,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/broker/pkg/provider"
-	"github.com/luxfi/broker/pkg/types"
-	"github.com/luxfi/zap"
+	"lux.network/broker/pkg/provider"
+	"lux.network/broker/pkg/types"
+	"lux.network/zap"
 )
 
 const (

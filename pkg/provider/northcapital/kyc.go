@@ -6,7 +6,7 @@
 //   POST /tapiv3/index.php/v1/performAccredited   — Reg D 506(c) accredited
 //   POST /tapiv3/index.php/v1/recordSuitability   — suitability questionnaire
 //
-// Lux's amld overlay (luxfi/amld) layers an independent screen on top
+// Lux's amld overlay (lux.network/amld) layers an independent screen on top
 // of these results, per §6 of the integration brief. Where the two
 // disagree, the conservative path (block + escalate) wins.
 //

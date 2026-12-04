@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/broker/pkg/types"
-	"github.com/luxfi/zap"
+	"lux.network/broker/pkg/types"
+	"lux.network/zap"
 )
 
 // startTestDEX boots a ZAP node that speaks the lx schema — decodes the

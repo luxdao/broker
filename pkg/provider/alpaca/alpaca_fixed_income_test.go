@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/types"
 )
 
 func TestListCorporateBonds(t *testing.T) {

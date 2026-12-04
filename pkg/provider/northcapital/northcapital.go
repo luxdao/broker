@@ -82,7 +82,7 @@ func (e *APIError) Error() string {
 
 // Config carries the per-environment credentials and tuning for the
 // TransactAPI adapter. Credentials are sealed under the per-tenant
-// KEK in luxfi/kms; see LoadFromKMS below for the documented
+// KEK in lux.network/kms; see LoadFromKMS below for the documented
 // integration hook.
 type Config struct {
 	// BaseURL is one of ProdURL or SandboxURL. Required.
@@ -161,7 +161,7 @@ func (p *Provider) Name() string { return "northcapital" }
 // LoadFromKMS is implemented in kms.go. The signature is
 // (ctx, kms, env) — see kms.go for the KMSGetter interface, error
 // sentinels (ErrKMSKeyMissing, ErrKMSDecryption), and the
-// brokerd-side wiring sketch against luxfi/kms.
+// brokerd-side wiring sketch against lux.network/kms.
 
 // --- HTTP transport ---
 //

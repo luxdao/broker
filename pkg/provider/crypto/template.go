@@ -17,7 +17,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/types"
 )
 
 // Config holds the common credentials and endpoints for a crypto exchange.

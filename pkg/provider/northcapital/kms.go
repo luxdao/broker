@@ -1,16 +1,16 @@
 // KMS hydration for the broker-side TransactAPI adapter. The
-// canonical luxfi/kms client (github.com/luxfi/kms) returns the
+// canonical lux.network/kms client (lux.network/kms) returns the
 // caller a plaintext value per name; the per-tenant-KEK unwrap
 // happens server-side in the KMS process. The adapter therefore
 // holds a small KMSGetter interface — narrowly the surface
-// luxfi/kms.GetWith satisfies — so the adapter has zero direct
-// dependency on luxfi/kms while remaining trivially wireable from
+// lux.network/kms.GetWith satisfies — so the adapter has zero direct
+// dependency on lux.network/kms while remaining trivially wireable from
 // brokerd startup.
 //
 // brokerd wiring sketch (kept out of this file to keep the
 // dependency direction one-way):
 //
-//	import "github.com/luxfi/kms"
+//	import "lux.network/kms"
 //
 //	type kmsAdapter struct{ cfg kms.Config }
 //	func (a *kmsAdapter) Get(ctx context.Context, name string) (string, error) {
@@ -25,7 +25,7 @@
 //
 // Source-of-design: Public-Spec
 // Source-ref: legal/partnerships/northcapital/
-// NorthCapital_Lux_Integration_Brief.md §2; github.com/luxfi/kms
+// NorthCapital_Lux_Integration_Brief.md §2; lux.network/kms
 // public Go surface (kms.Get / kms.GetWith).
 //
 // Authored under the Independent-Implementation Clean-Room Engineering
@@ -41,7 +41,7 @@ import (
 
 // KMSGetter is the minimal surface LoadFromKMS depends on. The
 // canonical implementation is a one-line wrapper around
-// luxfi/kms.GetWith; callers free to substitute any secret-store
+// lux.network/kms.GetWith; callers free to substitute any secret-store
 // surface that returns plaintext values per name. The interface
 // returns the plaintext value of name — the unwrap-under-the-per-
 // tenant-KEK happens server-side in the KMS process, never inside
@@ -95,7 +95,7 @@ func loadOne(ctx context.Context, kms KMSGetter, env, field string) (string, err
 	return v, nil
 }
 
-// isMissingErr classifies an error as "not found". luxfi/kms surfaces
+// isMissingErr classifies an error as "not found". lux.network/kms surfaces
 // not-found via the zapclient.ErrNotFound sentinel, which is
 // reachable from errors.Is. We also accept plain errors carrying
 // "not found" in the message text so any KMSGetter wrapper without
@@ -105,9 +105,9 @@ func isMissingErr(err error) bool {
 		return false
 	}
 	// String-form check covers wrapping layers that lose the typed
-	// sentinel; the canonical luxfi/kms client preserves the typed
+	// sentinel; the canonical lux.network/kms client preserves the typed
 	// error through GetWith so errors.Is works first. We deliberately
-	// do not import luxfi/kms here to keep the dep direction clean.
+	// do not import lux.network/kms here to keep the dep direction clean.
 	msg := err.Error()
 	return contains(msg, "not found") || contains(msg, "NotFound")
 }

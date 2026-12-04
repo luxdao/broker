@@ -10,8 +10,8 @@ import (
 	"time"
 
 	"github.com/go-chi/chi/v5"
-	"github.com/luxfi/broker/pkg/provider"
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/provider"
+	"lux.network/broker/pkg/types"
 )
 
 func newTestRouter() (chi.Router, *MemoryStore) {

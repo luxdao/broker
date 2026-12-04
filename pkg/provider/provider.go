@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/types"
 )
 
 // TradingExtended is an optional interface for providers that support

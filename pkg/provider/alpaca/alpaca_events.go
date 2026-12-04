@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/types"
 )
 
 // --- EventStreamer implementation ---

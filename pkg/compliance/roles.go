@@ -5,7 +5,7 @@ import (
 	"net/http"
 
 	"github.com/go-chi/chi/v5"
-	"github.com/luxfi/compliance/pkg/rbac"
+	"lux.network/compliance/pkg/rbac"
 )
 
 // rolesHandler holds RBAC HTTP handler state.

@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/types"
 )
 
 func TestTWAPSchedulerStart(t *testing.T) {

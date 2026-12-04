@@ -10,7 +10,7 @@
 //     interim defence pattern from the currencycloud audit). Failure
 //     → 401 without revealing any state.
 //  3. HMAC signature is verified (when present) against WebhookAuthKey
-//     loaded from luxfi/kms — defence-in-depth on top of #4. The
+//     loaded from lux.network/kms — defence-in-depth on top of #4. The
 //     TransactAPI public encrypted-webhooks guide is silent on HMAC;
 //     the integration brief §7 nevertheless prescribes one for the
 //     Lux boundary, so the adapter honors WebhookAuthKey when set and

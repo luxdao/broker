@@ -15,7 +15,7 @@ import (
 
 	"golang.org/x/crypto/bcrypt"
 
-	"github.com/luxfi/broker/pkg/token"
+	"lux.network/broker/pkg/token"
 )
 
 // alg is the only signature algorithm this package issues or accepts. The

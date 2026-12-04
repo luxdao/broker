@@ -7,7 +7,7 @@
  * Usage:
  *   // Before: const alpaca = new AlpacaClient()
  *   // After:
- *   import { AlpacaCompat } from '@luxfi/broker/compat/alpaca'
+ *   import { AlpacaCompat } from '@luxdao/broker/compat/alpaca'
  *   const alpaca = new AlpacaCompat({ brokerUrl: 'http://localhost:8090', accountId: '...' })
  *   // Same API surface as before
  *   const positions = await alpaca.getPositions()

@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/broker/pkg/types"
+	"lux.network/broker/pkg/types"
 )
 
 const (
